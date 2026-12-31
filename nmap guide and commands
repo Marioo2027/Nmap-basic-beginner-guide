@@ -1,0 +1,8 @@
+Hello, this is a basic nmap guide and commands to help u learn nmap and what it is used for. What is nmap tho? Nmap is a complex cybersecurity tool used to scan entire networks of companies etc. This tool shows open ports ready to be exploited. Use nmap for pentesting reasons only, not illegally! Here are some very easy and beginner friendly nmap commands for u to test: 
+nmap (ip adress) basic scanning of an ip/network
+nmap -Pn (ip adress) -treats all hosts equally/scans all hosts even if offline
+nmap -sV (ip adress) -shows the versions
+nmap -O (ip adress) -shows the Operating system of the user/ip
+nmap -A (ip adress) agressive nmap scanning
+nmap -p (ip adress) specifies the port
+nmap -6 (ip adress) enables ip v6 scanning
